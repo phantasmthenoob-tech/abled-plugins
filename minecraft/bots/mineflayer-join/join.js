@@ -1,6 +1,8 @@
 /*
- * Joins snow.playwithbao.com:25565 as an offline-mode player, answers AuthMe's
+ * Joins a Minecraft server as an offline-mode player, answers AuthMe's
  * register/login prompt, idles for five minutes and leaves.
+ *
+ * Default target: 104.234.6.162:25712 as "Trimmbu".
  *
  *   node join.js                     # defaults from the constants below
  *   MC_MINUTES=5 node join.js        # stay time
@@ -14,11 +16,11 @@
 const mineflayer = require('mineflayer');
 const { ping } = require('minecraft-protocol');
 
-const HOST = process.env.MC_HOST || 'snow.playwithbao.com';
-const PORT = Number(process.env.MC_PORT || 25565);
-const USERNAME = process.env.MC_USERNAME || 'freebuff';
+const HOST = process.env.MC_HOST || '104.234.6.162';
+const PORT = Number(process.env.MC_PORT || 25712);
+const USERNAME = process.env.MC_USERNAME || 'Trimmbu';
 // Anything works for a fresh AuthMe account; fixed so the log states what was used.
-const PASSWORD = process.env.MC_PASSWORD || 'Freebuff-9x31Qa';
+const PASSWORD = process.env.MC_PASSWORD || 'Trimmbu-9x31Qa';
 const STAY_MS = Number(process.env.MC_MINUTES || 5) * 60 * 1000;
 
 const startedAt = Date.now();
